@@ -26,6 +26,7 @@ export default function RootLayout({
       <head>
         
         <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet" />
+          <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@48,400,0,0&icon_names=logo_dev" />
       </head>
       <link rel="icon" type="image/png" href="https://i.postimg.cc/63BbGZrp/android-chrome-192x192.png"/>
       <body // Removed whitespace between html and body
@@ -41,6 +42,7 @@ export default function RootLayout({
           <a href="https://www.instagram.com/_s.d.nil_?igsh=YzljYTk1ODg3Zg==" target="_blank" className="footer-social" style={{ margin: '0 10px' }}><i className="bx bxl-instagram" style={{ fontSize: '25px' }}></i></a> {/* Added margin for spacing */}
           <a href="https://www.facebook.com/share/15ZjjcF7VE/" target="_blank" className="footer-social" style={{ margin: '0 10px' }}><i className="bx bxl-facebook" style={{ fontSize: '25px' }}></i></a> {/* Added margin for spacing */}
           <a href="https://github.com/S-D-Nil" target="_blank" className="about-social-icon" style={{ margin: '0 10px' }}><i className="bx bxl-github" style={{ fontSize: '25px' }}></i></a> {/* Added margin for spacing */}
+          <a href="https://sdnilportfolio.vercel.app/" target="_blank" class="deve"><span class="material-symbols-outlined"> logo_dev </span> </a>
         </div>
       </body>
     </html>

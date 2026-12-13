@@ -78,3 +78,11 @@ html, body {
   border-top-right-radius: 10px; /* Top-right border radius */
   height: 30px; /* Footer height */
 }
+
+.deve {
+  font-size: 95px;
+  font-weight: 1000px;
+  color: #fff;
+  margin: 25px;
+  
+}

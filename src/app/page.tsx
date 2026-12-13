@@ -77,7 +77,7 @@ const Home: FC = () => {
       <header className="mb-8 relative"> {/* Added relative positioning */}
         <img
           src="https://i.postimg.cc/HLPNh8SF/Me8.jpg"
-          alt="Profile Picture"
+          alt="Portrait of S.D.Nil web developer in Chattogram,Bangladesh"
           className="absolute top-[-10px] left-4 w-16 h-16 rounded-full object-cover border-2 border-primary" // Adjusted top and left for fixed positioning
         />
         <h1 className="text-4xl font-bold text-center text-primary mb-6 mt-4 pt-4"> {/* Adjusted margin-top and added padding-top */}
